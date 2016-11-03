@@ -11,15 +11,15 @@ This wiki is destined to disseminate great blogs, podcasts, free ebooks and rele
 
 ***
 ## ASP.Net
-* Podcasts
-* Ebooks
-* Blogs
-* Links
+* [Podcasts](https://github.com/JonatanKappsDev/dev-links/wiki/ASP.Net---Podcasts)
+* [Ebooks](https://github.com/JonatanKappsDev/dev-links/wiki/ASP.Net---Ebooks)
+* [Blogs](https://github.com/JonatanKappsDev/dev-links/wiki/ASP.Net---Blogs)
+* [Links](https://github.com/JonatanKappsDev/dev-links/wiki/ASP.Net---Links)
 
 
 ***
 ## Front-End
-* Podcasts
-* Ebooks
-* Blogs
-* Links
+* [Podcasts](https://github.com/JonatanKappsDev/dev-links/wiki/Front---End---Podcasts)
+* [Ebooks](https://github.com/JonatanKappsDev/dev-links/wiki/Front---End---Ebooks)
+* [Blogs](https://github.com/JonatanKappsDev/dev-links/wiki/Front---End---Blogs)
+* [Links](https://github.com/JonatanKappsDev/dev-links/wiki/Front---End---Links)
