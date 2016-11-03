@@ -7,3 +7,12 @@ The Ruby on Rails Podcast, a weekly conversation about Ruby on Rails,open source
 
 
 ***
+
+### Ruby Rogues
+The Ruby Rogues podcast is a panel discussion about topics relating to programming, careers, community, and Ruby. We release a conversation with notable programmers and Rubyists each week to help programmers advance in their careers and skills.
+
+[Ruby Rogues](https://devchat.tv/ruby-rogues)
+
+
+***
+
