@@ -24,3 +24,10 @@ The latest news in the Ruby and Rails community.
 
 ***
 
+###Start Here: Ruby on Rails
+Resources to help get you from knowing nothing to becoming a full-time web developer. Everyone starts somewhere and you’re starting here.
+
+[Start Here: Ruby on Rails](http://starthere.fm/category/rubyonrails)
+
+
+***
